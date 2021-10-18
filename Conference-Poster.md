@@ -1,1 +1,1 @@
-qqq
+![My poster](https://github.com/poster.png).
