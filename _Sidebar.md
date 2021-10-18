@@ -2,13 +2,13 @@
 [Home](./)
 
 ## Conference Poster
-[[Conference Poster]]
+* [[Conference Poster]]
 
 ## Promotional Material
-[[Promotional Material]]
+* [[Promotional Material]]
 
 ## Design Process
-
+* [[Design Process]]
 
 
 
@@ -22,4 +22,4 @@
 * [[Summary]]
 
 ## Work Allocation
-[[Work Allocation]]
+* [[Work Allocation]]
