@@ -10,10 +10,8 @@
 ## Design Process
 * [[Design Process]]
 
-
-
-## Prototype
-* [[Prototype]]
+## Final Product
+* [[Final Product]]
 
 ## Reference List
 * [[Reference]]
