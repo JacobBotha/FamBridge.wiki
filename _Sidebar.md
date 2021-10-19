@@ -8,8 +8,11 @@
 * [[Promotional Material]]
 
 ## Design Process
-* [[Design Process]]
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
+* [Prototyping]
+* [Evaluation]
+
+
 
 ## Final Product
 * [[Final Product]]
