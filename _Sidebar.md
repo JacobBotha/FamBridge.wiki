@@ -9,8 +9,8 @@
 
 ## Design Process
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
-* [Prototyping]
-* [Evaluation]
+* [[Prototyping]]
+* [[Evaluation]]
 
 
 
