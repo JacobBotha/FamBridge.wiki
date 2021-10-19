@@ -9,7 +9,7 @@
 
 ## Design Process
 * [[Design Process]]
-* [Esploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
+* [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
 
 ## Final Product
 * [[Final Product]]
