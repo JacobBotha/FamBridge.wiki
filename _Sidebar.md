@@ -10,11 +10,12 @@
 ## Final Product
 * [[Final Product]]
 
-## Summery
-
+## Summary
+* Concept
+* Problem space
 
 ## Proposal
-
+* [Proposal](https://docs.google.com/document/d/10c46oXbqOvztFFQ_mXfSPgEQ0Wj5IICDfRdApns8yBk/edit?usp=sharing)
 
 ## Design Process
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
