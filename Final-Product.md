@@ -9,6 +9,8 @@ This product is a remote social communication application designed for the elder
 * ### Remote video call:
 The remote video call function is one of the most important functions, which can help the elderly to make calls with their families far away at any time.
 
+https://user-images.githubusercontent.com/88030276/138056876-72d9a647-a7f1-4044-90b4-fa1d4c64516b.png
+
 
 * ### Provide random topics:
 When the elderly are talking to their family members, according to our survey, some young people say that they sometimes do not know what topic they are talking to with the elderly at home. Therefore, the system will provide random topics when users chat to help activate the chat atmosphere and avoid embarrassment.
