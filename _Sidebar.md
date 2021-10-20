@@ -27,8 +27,5 @@
 ## Reference List
 * [[Reference]]
 
-## Summary
-* [[Summary]]
-
 ## Work Allocation
 * [[Work Allocation]]
