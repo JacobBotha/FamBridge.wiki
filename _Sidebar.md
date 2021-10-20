@@ -7,6 +7,9 @@
 ## Promotional Material
 * [[Promotional Material]]
 
+## Final Product
+* [[Final Product]]
+
 ## Summery
 
 
@@ -19,10 +22,6 @@
 * [Evaluation](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#evaluation)
 * [Limitations](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#limitations)
 
-
-
-## Final Product
-* [[Final Product]]
 
 ## Reference List
 * [[Reference]]
