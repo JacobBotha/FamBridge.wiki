@@ -15,8 +15,9 @@
 
 ## Design Process
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
-* [[Prototyping]]
-* [[Evaluation]]
+* [Prototyping](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#prototyping)
+* [Evaluation](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#evaluation)
+* [Limitations](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#limitations)
 
 
 
