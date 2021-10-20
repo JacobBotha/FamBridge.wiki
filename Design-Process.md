@@ -36,8 +36,8 @@ Interviews were developed to understand the needs of the stakeholders involved, 
 
 We’ve done the interview about what functionalities the users desired to get from our prototype and their views of the proposed functions. Users believe that the most direct way to strengthen communication is video chat, and they hope to track the health and daily activities of the elderly.
 
-[Interview link](https://docs.google.com/document/d/11zftlj2WCbaqdi5ZXOA04R1CCkfIqe_o/editusp=sharing&ouid=116866850152141939513&rtpof=true&sd=true)
-[answer (miro) link]
+[Interview link](https://docs.google.com/document/d/11zftlj2WCbaqdi5ZXOA04R1CCkfIqe_o/edit?usp=sharing&ouid=116866850152141939513&rtpof=true&sd=true)
+<br>[answer (miro) link](https://docs.google.com/forms/d/1kpBgadK3CUj30BNz_Av6tEtxODsFQ1c7udJRfwQ_o6Q/edit#responses)
 
 
 
