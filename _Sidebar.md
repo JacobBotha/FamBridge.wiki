@@ -7,6 +7,12 @@
 ## Promotional Material
 * [[Promotional Material]]
 
+## Concept 
+
+
+## Proposal
+
+
 ## Design Process
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
 * [[Prototyping]]
