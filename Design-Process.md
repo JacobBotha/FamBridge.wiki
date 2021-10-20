@@ -48,9 +48,10 @@ We’ve done the interview about what functionalities the users desired to get f
 <br>Our team used figma to produce the original form of the features we had summarized during the exploration phase. Two functions are designed according to the results from the research.
 
 * The first one is the video chat, with the topic generation which is to better start a conversation between the elderly people and young people.
-
-![](https://user-images.githubusercontent.com/88030276/138044163-2414c479-7a98-4799-b239-5e0460f2d6ea.png)
+> <img src="https://user-images.githubusercontent.com/88030276/138044163-2414c479-7a98-4799-b239-5e0460f2d6ea.png" width="480">
 * The second one is the event creation function, users can create events and other people can join it.
+
+> <img src="https://user-images.githubusercontent.com/88030276/138044125-d9356b49-b5c6-4b05-925a-90a0200712dd.png" width="480">
 
 # Evaluation
 Cognitive walkthrough and interviews are the strategies used in this evaluation. Seven tasks were required to complete in the walkthrough, the user research group will record the process and manage the following interviews for integrating the feedback of functionality and usability. From the observations of the user perception walkthrough and the analysis of the follow-up interviews, the user testers compiled feedback on the use of the three main features through Miro, and suggestions for interaction design and interface design were compiled as well.
