@@ -12,14 +12,16 @@
 * Developing promotional material for our project Instagram account 
 
 ### Jacob:
-* Decision making of technologies and implementation of final prototype
+* Decision making of technologies and implementation of the final prototype
 * All javascript programing in the react framework
 * Creating HTML/CSS and transitioning HTML/CSS created by Yuan and Fleur into a dynamic state so it is usable for different data.
 
 ### Manqi Wu (Maggie):
-* Conducted academic research to identify design 
-* Interviewed elders to determine their social needs 
+* Conducted academic research to identify design. 
+* Interviewed elders to determine their social needs. 
+* Concluded the design opportunities in the proposal.
 * Created evaluation protocol and conducted cognitive walkthroughs, interviews, facilitated analysis sessions for recognizing the feedback of evaluation.
+* Designed and produced posters and the cover of the homepage.
 * Worked with Carlos for creating the Wiki page.
 
 ### Yuxiao Liu：
