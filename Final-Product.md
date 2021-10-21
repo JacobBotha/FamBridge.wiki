@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/88030276/138283083-5c1866c5-40e1-4318-81b8-e1045023f454.png" width="100%">
+
 ## Instruction
 This product is a remote social communication application designed for the elderly. This application mainly uses social and mobile technology, hoping to help solve the problem of loneliness in the elderly. It will be dedicated to helping the elderly to communicate with family or friends more easily. And it can also help the elderly to manage their daily lives.
 
