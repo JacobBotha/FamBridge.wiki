@@ -11,8 +11,7 @@
 * [[Final Product]]
 
 ### Summary
-* Concept
-* Problem space
+* [[Summary]]
 
 ### Proposal
 * [Proposal](https://docs.google.com/document/d/10c46oXbqOvztFFQ_mXfSPgEQ0Wj5IICDfRdApns8yBk/edit?usp=sharing)
