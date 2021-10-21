@@ -1,6 +1,10 @@
 # Contents
 [Home](./)
 
+
+***
+
+
 ### Conference Poster
 * [[Conference Poster]]
 
@@ -9,6 +13,10 @@
 
 ### Final Product
 * [[Final Product]]
+
+
+***
+
 
 ### Summary
 * [[Summary]]
@@ -23,8 +31,11 @@
 * [Limitations](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#limitations)
 
 
-### Reference List
-* [[Reference]]
-
 ### Work Distribution
 * [[Work Distribution]]
+
+
+***
+
+### Reference List
+* [[Reference]]
