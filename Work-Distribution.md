@@ -1,4 +1,3 @@
-# Work Distribution 
 
 ### Yung-Yuan Hou (Yuan):
 * Designed UI using Figma 
