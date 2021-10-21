@@ -26,5 +26,5 @@
 ### Reference List
 * [[Reference]]
 
-### Work Allocation
-* [[Work Allocation]]
+### Work Distribution
+* [[Work Distribution]]
