@@ -26,9 +26,9 @@
 
 ### Design Process
 * [Exploration](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#exploration)
-* [Prototyping](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#prototyping)
-* [Evaluation](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#evaluation)
-* [Limitations](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#limitations)
+* [Figma Prototype](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#figma-prototype)
+* [User Testing](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#user-testing)
+* [Final Product](https://github.com/JacobBotha/FamBridge/wiki/Design-Process#final-product)
 
 
 ### Work Distribution
