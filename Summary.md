@@ -1,5 +1,5 @@
 
-Loneliness is incredibly common amongst elderly persons, with 26.3% experiencing it to a high degree. Loneliness can lead to increased mortality risk, cognitive decline, strokes, dementia, and many other health conditions. It also has a significant impact on mental health, strongly contributing to depression and anxiety. 
+Loneliness is incredibly common amongst elderly persons, with 26.3% experiencing it to a high degree[1]. Loneliness can lead to increased mortality risk, cognitive decline, strokes, dementia, and many other health conditions. It also has a significant impact on mental health, strongly contributing to depression and anxiety. 
 
 The primary contributors toward elderly loneliness include loss of familial connection, physical difficulties, and technical obstacles. Our solution aims to address these issues by: 
 
