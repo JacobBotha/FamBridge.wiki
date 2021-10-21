@@ -21,7 +21,7 @@
 * Interviewed elders to determine their social needs. 
 * Concluded the design opportunities in the proposal.
 * Created evaluation protocol and conducted cognitive walkthroughs, interviews, facilitated analysis sessions for recognizing the feedback of evaluation.
-* Designed and produced posters and the cover of the homepage.
+* Designed and produced posters including the team logo and the cover of the homepage.
 * Worked with Carlos for creating the Wiki page.
 
 ### Yuxiao Liu：
